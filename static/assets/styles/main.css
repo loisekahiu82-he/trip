@@ -947,7 +947,7 @@ section,
 # Travel Hero Section
 --------------------------------------------------------------*/
 .travel-hero {
-  background: linear-gradient(color-mix(in srgb, var(--background-color), transparent 30%), color-mix(in srgb, var(--background-color), transparent 30%)), url("../images/travel/showcase-1.webp") center center no-repeat;
+  background: linear-gradient(color-mix(in srgb, var(--background-color), transparent 30%), color-mix(in srgb, var(--background-color), transparent 30%)), url("../img/travel/showcase-1.webp") center center no-repeat;
   background-size: cover;
   padding: 120px 0;
   min-height: 80vh;
@@ -2062,7 +2062,7 @@ section,
   right: 0;
   width: 100%;
   height: 100%;
-  background: url("../images/travel/misc-5.webp") center/cover no-repeat;
+  background: url("../img/travel/misc-5.webp") center/cover no-repeat;
   opacity: 0.1;
   z-index: 0;
 }
